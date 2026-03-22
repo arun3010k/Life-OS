@@ -1,0 +1,17 @@
+# .gitignore
+
+# Python virtual environment and cache
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables (CRITICAL)
+.env
+
+# Database (Keep your personal Pi data off GitHub)
+duckdb/*.duckdb
+duckdb/*.duckdb.wal
+
+# Windows specific
+Thumbs.db
